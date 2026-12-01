@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #070a09;
+  --color-panel: #0c100f;
+  --color-panel-2: #111614;
+  --color-raised: #161d1a;
+  --color-line: #1c2420;
+  --color-line-2: #27322d;
+  --color-brand: #22c55e;
+  --color-brand-2: #4ade80;
+  --color-fg: #e9efec;
+  --color-muted: #8b9792;
+  --color-dim: #5c6762;
+  --color-warn: #f5a524;
+  --color-danger: #f0525f;
+  --color-info: #5b8def;
+  --color-violet: #a78bfa;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --animate-wave: wave 1.1s ease-in-out infinite;
+
+  @keyframes wave {
+    0%, 100% { transform: scaleY(0.35); }
+    50% { transform: scaleY(1); }
+  }
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  font-size: 14px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #26312c transparent;
+}
+
+.canvas-dots {
+  background-image: radial-gradient(circle, #1f2925 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+input[type="range"] {
+  accent-color: var(--color-brand);
+}
